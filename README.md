@@ -1,6 +1,68 @@
-# Getting Started with Create React App
+# 360airo – AI-Powered Email Marketing Automation
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+360airo is a full-featured AI-driven email marketing platform designed to automate personalized email creation, campaign scheduling, audience targeting, analytics, and workflow optimization.  
+This project replicates core functionalities of modern AI email tools like instantly.ai and smartlead.ai, offering an end-to-end experience for generating, managing, and tracking email campaigns.
+
+---
+
+## 🚀 Features
+
+### ⭐ Dashboard
+- Real-time email marketing analytics  
+- Total campaigns, open rate, click rate, subscribers, revenue, bounce rate  
+- Clean modern UI with animated metric cards  
+
+### ⭐ Sidebar Navigation
+- Dashboard  
+- Email Lists  
+- Email Accounts  
+- Campaigns  
+- Analytics  
+
+### ⭐ Campaign System
+- Create & configure campaigns  
+- AI-powered personalization  
+- Contact selection and segmentation  
+- Validate & schedule campaigns  
+- Launch campaigns with pacing control  
+
+### ⭐ AI Personalization Workflow
+- Multi-step questionnaire to gather campaign context  
+- AI Assistant configuration  
+- Generate AI-powered email pitches  
+- Approve / reject / regenerate emails  
+- Email preview page with approval state  
+- Final validation and campaign launch UI  
+
+### ⭐ Contact Management
+- Add, edit, delete contacts  
+- Check website data availability  
+- Select contacts for targeting  
+- Dynamic progress tracking  
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- React.js  
+- React Router  
+- CSS3 / Custom UI  
+- Bootstrap (partial)  
+- React Icons  
+
+**Tools**
+- Git & GitHub  
+- VS Code  
+- AI-based Email Generation Logic (custom implementation)
+
+---
+
+## 📂 Project Structure (Frontend)
+
+
+
+# Getting Started with Create React App
 
 ## Available Scripts
 
