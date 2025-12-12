@@ -1,0 +1,105 @@
+.ai-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.ai-card {
+  width: 650px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+/* Header Gradient */
+.ai-header {
+  background: linear-gradient(90deg, #8a2be2, #ff4edb);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  cursor: pointer;
+  font-size: 22px;
+  color: white;
+}
+
+/* Progress bar */
+.progress {
+  height: 6px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 4px;
+}
+
+.progress-bar {
+  height: 6px;
+  background: #fff;
+  border-radius: 4px;
+}
+
+/* AI Message Bubble */
+.ai-message {
+  display: flex;
+  gap: 12px;
+  padding: 20px 25px;
+}
+
+.bot-icon {
+  font-size: 28px;
+  background: #f0e7ff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.message-text {
+  background: #f7f7f7;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* Input Section */
+.input-section {
+  padding: 15px 25px 25px 25px;
+}
+
+.ai-input {
+  width: 100%;
+  border-radius: 12px;
+  resize: none;
+}
+
+.send-btn {
+  margin-top: 10px;
+  background: linear-gradient(90deg, #8a2be2, #ff4edb);
+  color: white;
+  border-radius: 10px;
+  float: right;
+}
+
+/* Pagination Dots */
+.pagination-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 0 25px 0;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #d8d8d8;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background: #8a2be2;
+  transform: scale(1.2);
+}
+

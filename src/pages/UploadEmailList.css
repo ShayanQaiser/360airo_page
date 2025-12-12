@@ -1,0 +1,33 @@
+.upload-page .box {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.big-input {
+  height: 50px;
+  font-size: 16px;
+}
+
+/* Upload CSV Box */
+.upload-box {
+  border: 2px dashed #d1d5db;
+  border-radius: 14px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  background: #fafafa;
+  transition: 0.2s ease;
+}
+
+.upload-box:hover {
+  background: #f3f3f3;
+  border-color: #4f46e5;
+}
+
+.preview-empty {
+  padding: 40px 10px;
+  border: 2px dashed #e5e7eb;
+  border-radius: 12px;
+  background: #fafafa;
+}

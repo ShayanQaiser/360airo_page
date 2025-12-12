@@ -1,0 +1,263 @@
+/* PAGE LAYOUT */
+.target-wrapper {
+  padding: 25px 40px;
+  background: #fafafb;
+}
+
+/* BACK LINK */
+.back-link {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.page-title {
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.page-subtitle {
+  color: #7a7a7a;
+  margin-top: -4px;
+}
+
+/* TOP INFO PILLS */
+.top-info {
+  display: flex;
+  gap: 18px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  background: white;
+  padding: 14px 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+  min-width: 190px;
+}
+
+.pill label {
+  display: block;
+  font-size: 12px;
+  color: #7a7a7a;
+  margin-bottom: 2px;
+}
+
+.pill span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.purple-pill {
+  background: #f4e8ff;
+  border-left: 4px solid #a855f7;
+}
+
+.purple-text {
+  color: #7a00ff;
+}
+
+/* TOOLBAR */
+.toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.status-select {
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: white;
+}
+
+.btn-light {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+
+.continue-btn {
+  background: #7a00ff;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(122,0,255,0.3);
+}
+
+.continue-btn:hover {
+  background: #6600d4;
+}
+
+/* TABLE */
+.table-container {
+  background: white;
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f5f5f5;
+}
+
+thead th {
+  padding: 14px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #555;
+}
+
+tbody td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* PERSON CELL */
+.person-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #7a00ff;
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* EMAIL BLUE */
+.email {
+  color: #3f53ff;
+}
+
+/* AI Potential */
+.potential {
+  color: green;
+  font-weight: 700;
+}
+/* ------------------------------
+   ANIMATIONS
+------------------------------- */
+
+/* Fade-in Animation for page load */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0px); }
+}
+
+.target-wrapper {
+  animation: fadeIn 0.4s ease;
+}
+
+/* Card hover lift */
+.table-container,
+.pill {
+  transition: 0.25s ease;
+}
+
+.table-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+.pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Table Row Hover */
+tbody tr {
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+tbody tr:hover {
+  background: #f7f2ff !important; /* soft purple */
+  transform: scale(1.002);
+}
+
+/* Avatar soft pop */
+.avatar {
+  transition: 0.3s ease;
+}
+
+tbody tr:hover .avatar {
+  transform: scale(1.08);
+  box-shadow: 0 4px 12px rgba(122,0,255,0.30);
+}
+
+/* Continue Button Animations */
+.continue-btn {
+  transition: 0.2s ease;
+}
+
+.continue-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(122,0,255,0.45);
+}
+
+.continue-btn:active {
+  transform: scale(0.97);
+}
+
+/* Checkbox Interaction */
+input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+  accent-color: #7a00ff;
+}
+
+input[type="checkbox"]:hover {
+  filter: brightness(1.2);
+}
+
+input[type="checkbox"]:active {
+  transform: scale(1.35);
+}
+
+/* Smooth transitions for all table cells */
+td, th {
+  transition: 0.2s ease;
+}
+
+/* Search bar animation */
+.search-input,
+.status-select,
+.btn-light {
+  transition: 0.25s ease;
+}
+
+.search-input:focus,
+.status-select:focus,
+.btn-light:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}

@@ -1,0 +1,50 @@
+/* CARD DESIGN */
+.create-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  border: 1px solid #e5e7eb;
+}
+
+/* CARD WIDTHS */
+.left-card {
+  width: 58%;
+  min-width: 330px;
+}
+
+.right-card {
+  width: 32%;
+  min-width: 260px;
+}
+
+/* INPUT SIZE */
+.input-lg {
+  height: 50px;
+  border-radius: 10px;
+}
+
+/* Audience Dropdown */
+.audience-dropdown {
+  background: #fafafa;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Progress bar */
+.progress {
+  height: 8px;
+  border-radius: 8px;
+}
+
+.progress-bar {
+  background-color: #4f46e5;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .left-card,
+  .right-card {
+    width: 100%;
+  }
+}

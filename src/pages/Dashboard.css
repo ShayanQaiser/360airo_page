@@ -1,0 +1,144 @@
+.dashboard-wrapper {
+  padding: 40px 50px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.dash-title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.dash-welcome {
+  color: #555;
+  margin-top: 5px;
+}
+
+.status-badge {
+  background: #e8f9e9;
+  color: #0f8b2c;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.top-stats-row {
+  margin-top: 25px;
+  display: flex;
+  gap: 18px;
+}
+
+.top-stat-box {
+  background: white;
+  padding: 16px 20px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+  min-width: 150px;
+}
+
+.top-stat-box h4 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.top-stat-box p {
+  color: #666;
+  margin: 0;
+  font-size: 13px;
+}
+
+/* Section */
+.section-title {
+  margin-top: 35px;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  color: #777;
+  margin-top: -6px;
+}
+
+/* Metric Grid */
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 20px;
+}
+
+.metric-card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  animation: fadeIn .4s ease;
+}
+
+.metric-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.metric-icon {
+  font-size: 26px;
+  padding: 12px;
+  border-radius: 14px;
+  color: white;
+}
+
+.blue-bg { background: #3b82f6; }
+.purple-bg { background: #a855f7; }
+.green-bg { background: #22c55e; }
+.orange-bg { background: #f59e0b; }
+.red-bg { background: #ef4444; }
+
+.metric-value {
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.metric-label {
+  color: #777;
+  margin-top: -4px;
+}
+
+.metric-change {
+  font-weight: 600;
+}
+
+/* Progress Bars */
+.metric-progress {
+  margin-top: 10px;
+  height: 6px;
+  background: #eee;
+  border-radius: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 20px;
+}
+
+.blue-bar { background: #3b82f6; }
+.purple-bar { background: #a855f7; }
+.green-bar { background: #22c55e; }
+
+/* Hover Animation */
+.metric-card:hover {
+  transform: translateY(-4px);
+  transition: 0.2s ease;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.12);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-page {
+  animation: fadeIn .4s ease;
+}

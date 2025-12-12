@@ -1,0 +1,114 @@
+/* PAGE CONTAINER */
+.configure-container {
+  padding: 24px;
+  width: 100%;
+}
+
+/* BACK LINK */
+.back-link {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* TOP INFO ROW */
+.top-info-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+/* INFO PILLS */
+.info-pill {
+  background: #ffffff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  min-width: 180px;
+}
+
+.green-pill {
+  border-left: 4px solid #34d399;
+}
+
+.yellow-pill {
+  border-left: 4px solid #fbbf24;
+}
+
+/* MAIN TWO CARDS ROW */
+.main-card-row {
+  display: flex !important;
+  gap: 24px;
+  margin-top: 24px;
+
+  /* THIS IS THE REAL FIX */
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: nowrap !important;
+  width: 100%;
+  overflow: visible;
+}
+
+/* LEFT MAIN CARD */
+.left-ai-card {
+  background: #ffffff;
+  width: 62% !important;
+  min-width: 360px;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* RIGHT PURPLE CARD */
+.right-ai-card {
+  width: 34% !important;
+  min-width: 260px;
+  padding: 24px;
+
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;
+  border-radius: 16px;
+  border: none !important;
+  color: #fff !important;
+
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+  position: relative;
+  z-index: 5;
+}
+
+/* FEATURE BOX LAYOUT */
+.feature-row {
+  display: flex;
+  gap: 14px;
+}
+
+.feature-box {
+  flex: 1;
+  background: #f9fafc;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+/* NEXT STEPS CARD */
+.next-steps {
+  margin-top: 28px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* RESPONSIVE FIXES */
+@media (max-width: 992px) {
+  .main-card-row {
+    flex-wrap: wrap !important; /* allow wrapping on smaller screens */
+  }
+
+  .left-ai-card,
+  .right-ai-card {
+    width: 100% !important;
+  }
+}
